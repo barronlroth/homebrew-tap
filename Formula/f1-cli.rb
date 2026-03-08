@@ -3,7 +3,7 @@ class F1Cli < Formula
   homepage "https://github.com/barronlroth/f1-cli"
   url "https://github.com/barronlroth/f1-cli.git",
       tag:      "v0.1.0",
-      revision: "1a1fcc7"
+      revision: "1a1fcc7d5c0109042dd94530640190d2b9c01874"
   license "MIT"
   head "https://github.com/barronlroth/f1-cli.git", branch: "main"
 
