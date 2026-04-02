@@ -5,21 +5,21 @@
 class Splitwise < Formula
   desc "A command-line interface for Splitwise"
   homepage "https://github.com/barronlroth/splitwise-cli"
-  version "1.0.0"
+  version "1.1.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/barronlroth/splitwise-cli/releases/download/v1.0.0/splitwise_1.0.0_darwin_amd64.tar.gz"
-      sha256 "6d62717b7233a44e388a5ee473475de716c7784697430d7c6ce472bf0c59294e"
+      url "https://github.com/barronlroth/splitwise-cli/releases/download/v1.1.0/splitwise_1.1.0_darwin_amd64.tar.gz"
+      sha256 "c2c6ef849e0cf6e658b90a112230a70fd2867e80a35ff1a1f472ab87e434bca6"
 
       define_method(:install) do
         bin.install "splitwise"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/barronlroth/splitwise-cli/releases/download/v1.0.0/splitwise_1.0.0_darwin_arm64.tar.gz"
-      sha256 "5c8ff362d54006a1dd50f9591574209a3d1500dd091060608e1eac13453a4260"
+      url "https://github.com/barronlroth/splitwise-cli/releases/download/v1.1.0/splitwise_1.1.0_darwin_arm64.tar.gz"
+      sha256 "293784c98c3905da9f2c429f6632d20e5f1cc21b6651c83b5f5ad06e23a0aa1f"
 
       define_method(:install) do
         bin.install "splitwise"
@@ -29,15 +29,15 @@ class Splitwise < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/barronlroth/splitwise-cli/releases/download/v1.0.0/splitwise_1.0.0_linux_amd64.tar.gz"
-      sha256 "467adbbc021934cb4afbab1836aa7ff2bc0f6630e3407a3870bb3a912e24c96e"
+      url "https://github.com/barronlroth/splitwise-cli/releases/download/v1.1.0/splitwise_1.1.0_linux_amd64.tar.gz"
+      sha256 "b2aa0cb7dd343bb75308c2ebeace165c4c86085e9138a84d58e65459a778364e"
       define_method(:install) do
         bin.install "splitwise"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/barronlroth/splitwise-cli/releases/download/v1.0.0/splitwise_1.0.0_linux_arm64.tar.gz"
-      sha256 "1340a91b0457f93ebe660f1ee319c8fe7c31e503969f98494a4d1efc69642f88"
+      url "https://github.com/barronlroth/splitwise-cli/releases/download/v1.1.0/splitwise_1.1.0_linux_arm64.tar.gz"
+      sha256 "4bb70f32b078690d40587d90f4579dd55c1b3d5dacfbea1833ce944eb676f56b"
       define_method(:install) do
         bin.install "splitwise"
       end
